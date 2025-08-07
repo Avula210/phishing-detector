@@ -1,0 +1,24 @@
+<<<<<<< HEAD
+{
+  "manifest_version": 3,
+  "name": "NetSentry - Phishing Detector",
+  "version": "1.0",
+  "description": "Detect phishing sites using simple detection logic.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": []
+}
+=======
+{
+  "manifest_version": 3,
+  "name": "NetSentry - Phishing Detector",
+  "version": "1.0",
+  "description": "Detect phishing sites using simple detection logic.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": []
+}
+>>>>>>> f288de6 (Added all project files and folders)
+	
